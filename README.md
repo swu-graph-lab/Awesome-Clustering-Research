@@ -1,3 +1,5 @@
+[SWU Graph Lab](https://swu-graph-lab.github.io/) · [Lab projects](https://swu-graph-lab.github.io/#projects)
+
 # Awesome Clustering Research
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -20,7 +22,7 @@ Tags are intentionally multi-label. For example, `[BIO+HG]` denotes biological c
 
 ## Browse the collection
 
-- Open the [live filterable publications page](https://liangqi-l.github.io/Awesome-Clustering-Research/), or serve `docs/` locally when developing the site.
+- Open the [live filterable publications page](https://swu-graph-lab.github.io/Awesome-Clustering-Research/), or serve `docs/` locally when developing the site.
 - Filter the canonical [machine-readable catalog](data/papers.json) by year, tag, venue, or code availability.
 - Papers below are grouped by year in reverse chronological order. Topic is expressed by tags rather than mutually exclusive sections.
 
