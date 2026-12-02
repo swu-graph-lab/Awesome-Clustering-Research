@@ -1,3 +1,5 @@
+[SWU Graph Lab](https://swu-graph-lab.github.io/) · [Lab projects](https://swu-graph-lab.github.io/#projects)
+
 # Awesome Clustering Research
 
 面向组内学生的聚类研究知识库，围绕三条相互交叉的主线整理：**生物聚类、超图聚类、LLM 聚类**。
@@ -12,6 +14,8 @@
 
 一篇论文可以有多个标签。例如：
 
+`BIO/sr` 是 `BIO` 下的子分类，相关论文仍可通过 `BIO` 筛选。
+
 - `[BIO+HG]`：用超图方法做生物数据聚类；
 - `[BIO+LLM]`：用 LLM 增强生物或医学聚类；
 - `[HG+LLM]`：用 LLM 做超图聚类；
@@ -22,7 +26,7 @@
 ## 使用方式
 
 - 在主 [README](README.md) 中按年份阅读；
-- 打开 [公开论文页面](https://liangqi-l.github.io/Awesome-Clustering-Research/)，按 `BIO / HG / LLM` 或关键词筛选；
+- 打开 [公开论文页面](https://swu-graph-lab.github.io/Awesome-Clustering-Research/)，按 `BIO / HG / LLM` 或关键词筛选；
 - 在 [结构化数据](data/papers.json) 中按年份、标签、会议或代码状态检索；
 - 新增论文时遵循 [贡献指南](CONTRIBUTING.md)，不要直接手改 README 中的论文列表。
 
@@ -49,3 +53,4 @@ python scripts/check_links.py
 ```
 
 本项目采用 [MIT License](LICENSE)。
+
